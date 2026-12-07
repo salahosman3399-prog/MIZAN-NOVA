@@ -1,0 +1,287 @@
+
+/* =====================================
+   MIZAN NOVA
+   Main Application Design
+   ===================================== */
+
+:root {
+  --background: #080808;
+  --surface: #111111;
+  --surface-light: #191919;
+  --text: #ffffff;
+  --muted: #999999;
+  --gold: #d5ad43;
+  --green: #36ad69;
+  --red: #e04444;
+  --purple: #9870d5;
+  --border: #292929;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  min-height: 100%;
+  background: var(--background);
+}
+
+body {
+  min-height: 100vh;
+  background: var(--background);
+  color: var(--text);
+  font-family: Arial, Tahoma, sans-serif;
+  direction: rtl;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+#app {
+  width: 100%;
+  max-width: 1100px;
+  min-height: 100vh;
+  margin: auto;
+  padding: 18px;
+}
+
+/* Header */
+
+.app-header {
+  padding: 22px 12px;
+  border-bottom: 1px solid var(--border);
+  text-align: center;
+}
+
+.brand h1 {
+  color: var(--gold);
+  font-size: 29px;
+  letter-spacing: 2px;
+  font-weight: 800;
+}
+
+.brand p {
+  margin-top: 7px;
+  color: var(--muted);
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+/* Screens */
+
+.screen {
+  display: none;
+}
+
+.screen.active {
+  display: block;
+}
+
+/* Welcome */
+
+.welcome-section {
+  text-align: center;
+  padding: 38px 12px 30px;
+}
+
+.welcome-section h2 {
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.welcome-section p {
+  color: var(--gold);
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+/* Rooms */
+
+.rooms-section {
+  padding: 10px 0 35px;
+}
+
+.section-title {
+  font-size: 17px;
+  margin-bottom: 20px;
+  padding-right: 10px;
+  border-right: 3px solid var(--gold);
+}
+
+.rooms-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.room-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 145px;
+  padding: 18px 10px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  color: var(--text);
+  text-align: center;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.room-card:active {
+  transform: scale(0.97);
+  background: var(--surface-light);
+}
+
+.room-number {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.room-title {
+  font-size: 13px;
+  font-weight: bold;
+  line-height: 1.6;
+  direction: ltr;
+}
+
+.room-description {
+  margin-top: 9px;
+  font-size: 12px;
+  color: #cccccc;
+}
+
+/* Room colors */
+
+.room-gold {
+  border-color: var(--gold);
+}
+
+.room-gold .room-title {
+  color: var(--gold);
+}
+
+.room-green {
+  border-color: var(--green);
+}
+
+.room-green .room-title {
+  color: var(--green);
+}
+
+.room-red {
+  border-color: var(--red);
+}
+
+.room-red .room-title {
+  color: var(--red);
+}
+
+.room-purple {
+  border-color: var(--purple);
+}
+
+.room-purple .room-title {
+  color: var(--purple);
+}
+
+.room-neutral {
+  border-color: #555555;
+}
+
+.room-neutral .room-title {
+  color: #dddddd;
+}
+
+/* Footer */
+
+.app-footer {
+  padding: 22px 8px;
+  border-top: 1px solid var(--border);
+  text-align: center;
+}
+
+.app-footer p:first-child {
+  color: var(--gold);
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.app-footer p:last-child {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 10px;
+  direction: ltr;
+}
+
+/* Room navigation */
+
+.room-navigation {
+  padding: 20px 0;
+}
+
+#home-button {
+  padding: 11px 18px;
+  color: white;
+  background: var(--surface-light);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.room-content {
+  min-height: 300px;
+  padding: 20px 10px;
+}
+
+/* Desktop */
+
+@media (min-width: 700px) {
+  #app {
+    padding: 30px;
+  }
+
+  .rooms-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .room-card {
+    min-height: 175px;
+  }
+
+  .brand h1 {
+    font-size: 36px;
+  }
+}
+
+/* Small phones */
+
+@media (max-width: 350px) {
+  #app {
+    padding: 12px;
+  }
+
+  .rooms-grid {
+    gap: 9px;
+  }
+
+  .room-card {
+    min-height: 125px;
+    padding: 12px 6px;
+  }
+
+  .room-title {
+    font-size: 11px;
+  }
+}
