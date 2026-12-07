@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="MIZAN NOVA — SMART ACCOUNTANT">
+  <title>MIZAN NOVA</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./css/app.css">
+</head>
+<body>
+  <div id="app">
+    <header class="app-header">
+      <div class="brand">
+        <h1>MIZAN NOVA</h1>
+        <p>SMART ACCOUNTANT</p>
+      </div>
+    </header>
+
+    <main id="home-screen" class="screen active">
+      <section class="welcome-section">
+        <h2>مرحباً بك في MIZAN NOVA</h2>
+        <p>Beyond Traditional Accounting</p>
+      </section>
+
+      <section class="rooms-section">
+        <h2 class="section-title">الغرف الرئيسية</h2>
+        <div class="rooms-grid">
+
+          <button class="room-card room-gold" data-room="simulator">
+            <span class="room-title">ACCOUNTING SIMULATOR</span>
+            <span>الدورة المحاسبية</span>
+          </button>
+
+          <button class="room-card room-green" data-room="knowledge">
+            <span class="room-title">KNOWLEDGE CENTER</span>
+            <span>مركز المعرفة</span>
+          </button>
+
+          <button class="room-card room-red" data-room="saved">
+            <span class="room-title">SAVED PROBLEMS</span>
+            <span>المسائل المحفوظة</span>
+          </button>
+
+          <button class="room-card room-purple" data-room="guide">
+            <span class="room-title">APPLICATION GUIDE</span>
+            <span>دليل التطبيق</span>
+          </button>
+
+          <button class="room-card room-neutral" data-room="rex">
+            <span class="room-title">COMING SOON</span>
+            <span>قريباً</span>
+          </button>
+
+        </div>
+      </section>
+
+      <footer class="app-footer">
+        <p>MIZAN NOVA</p>
+        <p>SMART ACCOUNTANT — Beyond Traditional Accounting</p>
+      </footer>
+    </main>
+
+    <main id="room-screen" class="screen">
+      <button id="home-button" type="button">العودة إلى الرئيسية</button>
+      <section id="room-content" class="room-content"></section>
+    </main>
+  </div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
