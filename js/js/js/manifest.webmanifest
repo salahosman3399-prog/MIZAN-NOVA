@@ -1,0 +1,13 @@
+{
+  "name": "MIZAN NOVA",
+  "short_name": "MIZAN NOVA",
+  "description": "SMART ACCOUNTANT — Beyond Traditional Accounting",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#080808",
+  "theme_color": "#080808"
+}
